@@ -1,0 +1,19 @@
+OmegaUse-OfficeVal · archived Harbor Oracle result
+Correction candidate · 7 verifier fixes with core-properties validation
+Published configuration coverage: 93/100
+Verified 100 terminal Oracle trials and their task checksums.
+
+strict-tasks • oracle
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│    100 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │   100 │
+└────────┴───────┘
+
+Archive result SHA-256 d404e7164069f56528d3b8a4d9419fdeaa94b21f6150a25de44ad302fad0963e

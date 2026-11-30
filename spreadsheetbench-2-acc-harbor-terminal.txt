@@ -1,0 +1,20 @@
+SpreadsheetBench 2 · Harbor Oracle result
+Task-level binary accuracy (ACC) · 297 numeric + 24 visual (17/24 full 
+checklist)
+Verified 321 terminal Oracle trials, 24 visual checklists, and task digests.
+
+tasks • oracle
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│    321 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │   321 │
+└────────┴───────┘
+
+Job result SHA-256 
+492a9004e23b301b9b37b6b237c4e7324897fd9e6b1bf4492ee53384247a05d9
